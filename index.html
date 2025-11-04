@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>R.Amirtharaj — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing skills, projects and resume." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <div class="logo">RA</div>
+          <div>
+            <div style="font-weight:800">R. Amirtahraj</div>
+            <div class="small muted">Full-Stack Developer • Diploma Student</div>
+          </div>
+        </div>
+
+        <nav>
+          <button class="hamburger" aria-label="menu" onclick="toggleNav()">☰</button>
+          <ul id="menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h1 class="reveal">Hi — I'm R. Amirtharaj</h1>
+          <p class="reveal">A diploma student and aspiring full-stack developer building practical, user-centered web apps. I enjoy clean UI, solid code and solving real problems.</p>
+          <div class="cta reveal">
+            <a class="btn" href="#projects">See Projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="card profile reveal">
+          <div class="avatar">RA</div>
+          <div style="font-weight:700">R. Amirtharaj</div>
+          <div class="small muted">Web developer • UX designer</div>
+          <div style="display:flex;gap:.6rem;margin-top:.6rem">
+            <a class="btn btn-ghost" href="Ratnakumar Amirtharaj.pdf">Resume</a>
+            <a class="btn" href="#projects">Work</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="reveal">
+        <div class="card">
+          <h2>About</h2>
+          <p class="muted">I'm a diploma student working on multiple computing assignments and practical projects. I focus on building maintainable frontends, pragmatic backends, and clean database designs. I enjoy teaching and documenting my work clearly.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid-3" style="margin-top:1rem">
+          <div class="card reveal">
+            <h3>Frontend</h3>
+            <ul class="muted">
+              <li>HTML, CSS, JavaScript</li>
+              <li>React / Next.js basics</li>
+              <li>Responsive & accessible UI</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <h3>Backend</h3>
+            <ul class="muted">
+              <li>Node.js, Express</li>
+              <li>REST APIs, Authentication</li>
+              <li>Relational DB design & SQL</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <h3>Tools</h3>
+            <ul class="muted">
+              <li>Git, GitHub, GitHub Pages</li>
+              <li>VS Code, Postman</li>
+              <li>Figma for quick UI mockups</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem">
+          <h4>Skill levels</h4>
+          <div style="display:grid;gap:.6rem;margin-top:.6rem">
+            <div class="skill reveal"><div class="small">HTML & CSS</div><div class="bar"><div class="fill" style="width:92%"></div></div></div>
+            <div class="skill reveal"><div class="small">JavaScript</div><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+            <div class="skill reveal"><div class="small">Java</div><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+            <div class="skill reveal"><div class="small">C#(.net)</div><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+            <div class="skill reveal"><div class="small">PHP</div><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+            <div class="skill reveal"><div class="small">Backend (Node.js)</div><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid" style="margin-top:1rem">
+          <article class=" project reveal">
+            <img src="images/imageGallery.png" alt="Project screenshot"/>
+            <div class="meta">
+              <h3>Image Gallary (UI/UX)</h3>
+              <p class="muted">UI design for CodeAlpha.</p>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <img src="images/calculator.png" alt="Project screenshot"/>
+            <div class="meta">
+              <h3>Calculator(UI/UX)</h3>
+              <p class="muted">A simple leave Calculotor build for CodAlpha project.</p>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <img src="images/musicPlayer.png" alt="Project screenshot"/>
+            <div class="meta">
+              <h3>Music Player(UX/UI)</h3>
+              <p class="muted">A simple leave Music Player build for CodAlpha project.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume">
+        <h2>Resume</h2>
+        <div class="resume-grid" style="margin-top:1rem">
+          <div class="card reveal">
+            <h3>Education</h3>
+            <p class="muted">Pearson High Diploma in Computing and Software Engineering — Diploma level coursework including Web Design, System Analysis and Professional Practice.</p>
+
+            <h3 style="margin-top:1rem">Experience</h3>
+            <ul class="muted">
+              <li>Group projects</li>
+              <li>UI/UX design projects</li>
+            </ul>
+
+            <a class="btn" download="Ratnakumar Amirtharaj" href="Ratnakumar Amirtharaj.pdf">Download Resume</a>
+          </div>
+
+          <aside class="card profile reveal">
+            <h4>Quick Info</h4>
+            <p class="muted">Location: Sri Lanka • Role: Diploma Student / Developer</p>
+            <p class="muted">Email: <a href="amirthan764@gmail.com">amirthan764@gmail.com</a></p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="grid-2" style="margin-top:1rem">
+          <div class="card reveal">
+            <form onsubmit="handleForm(event)">
+              <input required type="text" id="name" placeholder="name" />
+              <input required type="email" id="email" placeholder="Your email" />
+              <textarea required id="message" rows="5" placeholder="Message"></textarea>
+              <div style="display:flex;gap:.6rem">
+                <button class="btn" type="submit">Send</button>
+                <a class="btn btn-ghost" href="mailto:amirthan764@gmail.com">Email me</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="card reveal">
+            <h4>Follow</h4>
+            <p class="muted">LinkedIn — https://www.linkedin.com/in/ratnakumar-amirtharaj-64b9a5327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</p>
+            <p class="muted">GitHub — https://github.com/amir1999-max</p>
+            <h4 style="margin-top:1rem">Availability</h4>
+            <p class="muted">Open to Work and collaborative projects.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="muted">© R . Amirtharaj — Built with HTML, CSS & a little JS • Hosted on GitHub Pages</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
